@@ -1,0 +1,66 @@
+{% extends 'master/base.html' %}
+
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% block content %}
+
+    <header>
+        <div class="container">
+            <h1 class="logo">MyBrand</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to MyBrand</h2>
+            <p>Creating beautiful experiences for the web, one pixel at a time.</p>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Our Features</h2>
+            <div class="feature-cards">
+                <div class="card">
+                    <h3>Responsive Design</h3>
+                    <p>Looks great on any device, from mobile to desktop.</p>
+                </div>
+                <div class="card">
+                    <h3>Fast Performance</h3>
+                    <p>Optimized for speed and efficiency for a smooth experience.</p>
+                </div>
+                <div class="card">
+                    <h3>Modern Aesthetics</h3>
+                    <p>Sleek, clean design with a professional touch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MyBrand. All Rights Reserved.</p>
+        </div>
+    </footer>
+   
+{% endblock content %}
+</body>
+</html>
